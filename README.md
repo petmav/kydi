@@ -214,6 +214,13 @@ server on `0.0.0.0:3000` as uid 1001. `GET /api/health` backs the health check. 
 PUBLISHING.md. For operating a deployment (variables, backups, upgrades, monitoring, troubleshooting), see
 PRODUCTION.md.
 
+## Deploy on Weeny Cloud
+
+[Deploy Kydi on Weeny Cloud](https://weeny.cloud/deploy/kydi). The first deployment builds the image and can take
+several minutes. When it finishes, run `weeny logs kydi` on the server to get the one-time setup token.
+Open the HTTPS URL and use the token to create the first administrator. See the [production runbook](PRODUCTION.md)
+for backups and upgrades.
+
 ## Accepting payments with Stripe
 
 Each company connects its own Stripe account under **Settings → Online payments** (owner only). The page walks
